@@ -1,5 +1,59 @@
 [
  {
+  "id": "budget15-womens-10",
+  "number": "14",
+  "publishedAt": null,
+  "displayOrder": 140,
+  "status": "published",
+  "isPublic": true,
+  "title": "彼女に贈る 予算15,000円以内のブランド小物10選",
+  "subtitle": "予算15,000円以内で選べるブランド小物を全10点、価格順にまとめました。彼女へのギフトに。",
+  "category": "ギフト",
+  "cover": "assets/creative/budget15her-14/cover.jpg",
+  "snsImage": "assets/creative/budget15her-14/cover.jpg",
+  "coverFit": "contain",
+  "productIds": [
+   "b15w-furla-key",
+   "b15w-ilbisonte-coin",
+   "b15w-lanvin-fragment",
+   "b15w-clathas-key",
+   "b15w-pauljoe-mini",
+   "b15w-marimekko-pouch",
+   "b15w-pauljoe-horse",
+   "b15w-vivienne-keyring",
+   "b15w-lanvin-key",
+   "b15w-pauljoe-long"
+  ],
+  "videoUrl": "",
+  "layout": "category-ads",
+  "groups": [
+   {
+    "id": "all",
+    "title": "予算15,000円以内のブランド小物10選",
+    "productIds": [
+     "b15w-furla-key",
+     "b15w-ilbisonte-coin",
+     "b15w-lanvin-fragment",
+     "b15w-clathas-key",
+     "b15w-pauljoe-mini",
+     "b15w-marimekko-pouch",
+     "b15w-pauljoe-horse",
+     "b15w-vivienne-keyring",
+     "b15w-lanvin-key",
+     "b15w-pauljoe-long"
+    ],
+    "collage": "assets/creative/budget15her-14/cover.jpg",
+    "sortOrder": "price-ascending"
+   }
+  ],
+  "creativeAssets": {
+   "cover": "assets/creative/budget15her-14/cover.jpg",
+   "origin": "user-supplied-social-artwork",
+   "notes": "2026-12-02に作成した完成画像（表紙・商品ページ）を掲載。商品写真は実際の商品画像です。",
+   "summary": "assets/creative/budget15her-14/cover.jpg"
+  }
+ },
+ {
   "id": "budget15-mens-10",
   "number": "13",
   "publishedAt": null,

@@ -6039,5 +6039,355 @@
   "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
   "priceTaxLabel": "税込",
   "supplementalImage": "assets/creative/budget15-13/product-10.jpg"
+ },
+ {
+  "id": "b15w-furla-key",
+  "name": "FURLA カメリア キーケース",
+  "category": "キーケース",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/x-sell/43626182/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a0bdff5.20fe6bec.5a0bdff6.1d76e5d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-sell%2F43626182%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-furla-key.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 1,
+  "price": 10000,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-01.jpg"
+ },
+ {
+  "id": "b15w-ilbisonte-coin",
+  "name": "IL BISONTE トライアングル型コインパース",
+  "category": "コインパース",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/noix/ilb_5402305041/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a2aca4d.20fe6bec.5a2aca4e.6c2dc6b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoix%2Filb_5402305041%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-ilbisonte-coin.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 2,
+  "price": 11000,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-02.jpg"
+ },
+ {
+  "id": "b15w-lanvin-fragment",
+  "name": "LANVIN en Bleu リュクサンブールカラー フラグメントケース",
+  "category": "フラグメントケース",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/sacs-bar/484172/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a19f26a.20fe6bec.5a19f26b.1ee80e24/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsacs-bar%2F484172%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-lanvin-fragment.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 3,
+  "price": 11000,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-03.jpg"
+ },
+ {
+  "id": "b15w-clathas-key",
+  "name": "CLATHAS ペルル キーケース",
+  "category": "キーケース",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/sacs-bar/cla-190714/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a1980b6.20fe6bec.5a1980b7.4e0fb9b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsacs-bar%2Fcla-190714%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-clathas-key.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 4,
+  "price": 11000,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-04.jpg"
+ },
+ {
+  "id": "b15w-pauljoe-mini",
+  "name": "PAUL & JOE ACCESSOIRES CAT BIJOU ミニ財布",
+  "category": "ミニ財布",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/richard/pja-w1463/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a0873d5.20fe6bec.5a0873d6.0a6d2b6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frichard%2Fpja-w1463%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-pauljoe-mini.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 5,
+  "price": 11000,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-05.jpg"
+ },
+ {
+  "id": "b15w-marimekko-pouch",
+  "name": "Marimekko Tiise Mini Unikko ポーチ",
+  "category": "ポーチ",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/bleucommebleu/10220297-cp/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a26e3ef.20fe6bec.5a26e3f0.5e2fbcbd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbleucommebleu%2F10220297-cp%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-marimekko-pouch.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 6,
+  "price": 11550,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-06.jpg"
+ },
+ {
+  "id": "b15w-pauljoe-horse",
+  "name": "PAUL & JOE ACCESSOIRES HORSE BROOCH 口金ミニ財布",
+  "category": "口金ミニ財布",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/sacs-bar/pja-w1452/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a0873dd.20fe6bec.5a0873de.6c2dc6b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsacs-bar%2Fpja-w1452%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-pauljoe-horse.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 7,
+  "price": 12100,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-07.jpg"
+ },
+ {
+  "id": "b15w-vivienne-keyring",
+  "name": "Vivienne Westwood 3D ORB キーリング",
+  "category": "キーリング",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/importbrandgrace/8203011iuom0014/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a4a08d0.20fe6bec.5a4a08d1.3e5f6a7a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportbrandgrace%2F8203011iuom0014%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-vivienne-keyring.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 8,
+  "price": 12800,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-08.jpg"
+ },
+ {
+  "id": "b15w-lanvin-key",
+  "name": "LANVIN en Bleu デクール キーケース",
+  "category": "キーケース",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/sacs-bar/484953/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a1b0cb5.20fe6bec.5a1b0cb6.f8c7dd09/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsacs-bar%2F484953%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-lanvin-key.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 9,
+  "price": 13200,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-09.jpg"
+ },
+ {
+  "id": "b15w-pauljoe-long",
+  "name": "PAUL & JOE ACCESSOIRES CAT BIJOU ラウンド束入れ",
+  "category": "長財布",
+  "description": "",
+  "status": "listed",
+  "enabled": true,
+  "displayMode": "ad-only",
+  "editorial": {
+   "basis": "public-specifications",
+   "personallyUsed": false,
+   "specificationUrl": "https://item.rakuten.co.jp/sacs-bar/pja-w1461/",
+   "specificationSourceName": "提供された楽天の商品広告",
+   "checkedAt": "2026-12-01"
+  },
+  "merchants": [
+   {
+    "name": "楽天市場",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/ichiba/5a0873de.20fe6bec.5a0873df.b9de5233/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsacs-bar%2Fpja-w1461%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiI0MDB4NDAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+    "verified": true,
+    "verificationBasis": "楽天アフィリエイトのリンク作成画面で商品・価格・画像を照合。",
+    "renderMode": "provided-html",
+    "htmlPath": "affiliate/b15w-pauljoe-long.html",
+    "enabled": true,
+    "frameWidth": 560,
+    "frameHeight": 340
+   }
+  ],
+  "selectionNumber": 10,
+  "price": 14300,
+  "priceFrom": false,
+  "priceBasis": "楽天アフィリエイトのリンク作成画面で確認した表示額",
+  "priceTaxLabel": "税込",
+  "supplementalImage": "assets/creative/budget15her-14/product-10.jpg"
  }
 ]
