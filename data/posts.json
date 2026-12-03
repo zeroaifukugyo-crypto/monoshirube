@@ -1,4 +1,5 @@
-[
+
+  {"id": "refa-gift-5", "number": "18", "publishedAt": null, "displayOrder": 180, "status": "published", "isPublic": true, "title": "プレゼントにおすすめ 人気のReFaアイテム5選", "subtitle": "コームからドライヤーまで。贈って喜ばれる人気アイテムを厳選。", "category": "美容・ヘアケア", "cover": "assets/creative/refa-gift-18/cover.jpg", "snsImage": "assets/creative/refa-gift-18/cover.jpg", "coverFit": "contain", "productIds": ["refa-heart-comb-aira", "refa-aile-brush", "refa-marquise-with", "refa-straight-iron-pro", "refa-beautech-dryer-s-plus"], "videoUrl": "", "layout": "category-ads", "groups": [{"id": "all", "title": "プレゼントにおすすめ 人気のReFaアイテム5選", "productIds": ["refa-heart-comb-aira", "refa-aile-brush", "refa-marquise-with", "refa-straight-iron-pro", "refa-beautech-dryer-s-plus"], "collage": "assets/creative/refa-gift-18/cover.jpg", "sortOrder": "provided-order"}], "creativeAssets": {"cover": "assets/creative/refa-gift-18/cover.jpg", "origin": "user-supplied-social-artwork", "notes": "2026-12-03にBF投稿タイプ1（kawaguri式）で再制作した完成画像（表紙・まとめ・商品ページ）を掲載。商品写真は楽天市場の実際の商品画像です。", "summary": "assets/creative/refa-gift-18/summary.jpg"}},[
   {
      "id": "mens-fragrance-6",
      "number": "15",
