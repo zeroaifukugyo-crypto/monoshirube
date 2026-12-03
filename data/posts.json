@@ -1,4 +1,36 @@
 [
+  {
+     "id": "mens-fragrance-6",
+     "number": "15",
+     "publishedAt": null,
+     "displayOrder": 150,
+     "status": "published",
+     "isPublic": true,
+     "title": "第一印象で差がつく メンズ香水6選",
+     "subtitle": "香りの特徴から、気になる1本をチェック。",
+     "category": "美容・香水",
+     "cover": "assets/creative/mens-fragrance-15/cover.jpg",
+     "snsImage": "assets/creative/mens-fragrance-15/cover.jpg",
+     "coverFit": "contain",
+     "productIds": ["jomalone-wood-sage", "tomford-oud-wood", "aiam-chapter65", "samourai-eau-de-toilette", "ahres-sayu", "tomford-lost-cherry"],
+     "videoUrl": "",
+     "layout": "category-ads",
+     "groups": [
+         {
+              "id": "all",
+              "title": "第一印象で差がつく メンズ香水6選",
+              "productIds": ["jomalone-wood-sage", "tomford-oud-wood", "aiam-chapter65", "samourai-eau-de-toilette", "ahres-sayu", "tomford-lost-cherry"],
+              "collage": "assets/creative/mens-fragrance-15/cover.jpg",
+              "sortOrder": "provided-order"
+         }
+     ],
+     "creativeAssets": {
+         "cover": "assets/creative/mens-fragrance-15/cover.jpg",
+         "origin": "user-supplied-social-artwork",
+         "notes": "2026-12-03にBF投稿タイプ1（kawaguri式）で再制作した完成画像（表紙・まとめ・商品ページ）を掲載。商品写真は楽天市場の実際の商品画像です。",
+         "summary": "assets/creative/mens-fragrance-15/summary.jpg"
+     }
+  },
  {
   "id": "budget15-womens-10",
   "number": "14",
